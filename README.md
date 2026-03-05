@@ -25,15 +25,15 @@ La aplicación contempla tres tipos de usuario:
 
 Administrador:
 - Email: admin@beautyapp.com
-- Contraseña: 123456
+- Contraseña: admin123
 
 Empleado:
-- Email: maria.g@beautyapp.com
-- Contraseña: 123456
+- Email: maria@beautyapp.com
+- Contraseña: empleado123
 
 Cliente:
-- Email: ana.r@beautyapp.com
-- Contraseña: 123456
+- Email: ana@beautyapp.com
+- Contraseña: cliente123
 ---
 
 ## Tecnologías utilizadas
